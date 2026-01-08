@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>MergeMate</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<!-- Background image is handled via CSS -->
+<div class="page">
+
+    <!-- Bottom action strip ONLY -->
+    <form id="mergeForm" class="bottom-strip">
+        <input
+            type="file"
+            id="files"
+            name="files"
+            accept=".pdf"
+            multiple
+            required
+        />
+
+        <button type="submit" id="mergeBtn">
+            Merge PDFs
+        </button>
+
+        <p class="note">📱 Works on mobile & desktop</p>
+    </form>
+
+</div>
+
+</body>
+</html>
